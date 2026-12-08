@@ -1,2 +1,0 @@
-# testFolder
-testing purpose
